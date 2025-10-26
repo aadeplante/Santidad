@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Biblia Babel</title>
+<style>
+  body { font-family: sans-serif; text-align: center; margin-top: 50px; }
+  .bible-text { margin-top: 30px; font-size: 20px; }
+  button { padding: 10px 20px; margin: 5px; font-size: 16px; cursor: pointer; }
+</style>
+</head>
+<body>
+
+<h1>Biblia de Babel</h1>
+
+<div>
+  <button onclick="document.getElementById('bibleText').innerText = 'En el principio creó Dios los cielos y la tierra.'">Español</button>
+  <button onclick="document.getElementById('bibleText').innerText = 'In principio creavit Deus caelum et terram.'">Latín</button>
+  <button onclick="document.getElementById('bibleText').innerText = 'In the beginning God created the heavens and the earth.'">Inglés</button>
+  <button onclick="document.getElementById('bibleText').innerText = 'Au commencement, Dieu créa les cieux et la terre.'">Francés</button>
+  <button onclick="document.getElementById('bibleText').innerText = 'Am Anfang schuf Gott Himmel und Erde.'">Alemán</button>
+  <button onclick="document.getElementById('bibleText').innerText = 'No princípio criou Deus os céus e a terra.'">Portugués</button>
+</div>
+
+<div id="bibleText" class="bible-text">
+  Haz clic en un botón para ver el texto.
+</div>
+
+</body>
+</html>
